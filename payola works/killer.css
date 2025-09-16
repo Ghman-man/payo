@@ -1,0 +1,12 @@
+image{
+    border-radius: 50px; 
+    width: 100px; 
+    height: 100px;
+    background-position: 100% 100%;
+}
+p{
+    text-align: center;
+}
+div{
+    text-align: left;
+}   

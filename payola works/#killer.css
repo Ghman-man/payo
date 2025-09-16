@@ -1,0 +1,61 @@
+/* page background */
+body{
+  margin:0;
+  font-family: Arial, Helvetica, sans-serif;
+  background:#cfeff7;              /* soft light-blue like your image */
+  color:#0d2540;
+  text-align:center;
+}
+
+/* center block */
+.card{
+  max-width:920px;
+  margin:0 auto;
+  padding:36px 20px 60px;
+}
+
+/* circular photo centered */
+.avatar{
+  width:140px;
+  height:140px;
+  border-radius:50%;
+  object-fit:cover;
+  display:block;                    /* ensures true centering */
+  margin:0 auto 16px;
+}
+
+/* headings */
+h1{ margin:10px 0 6px; font-size:36px; }
+h2{ margin:0 0 10px; font-size:18px; font-weight:700; }
+.quote{ font-style:italic; margin:0 0 24px; }
+
+/* thin gray rule like the screenshot */
+.rule{
+  height:1px;
+  border:0;
+  background:rgba(0,0,0,.18);
+  width:82%;
+  margin:26px auto;
+}
+
+/* two-column area */
+.two-col{
+  display:grid;
+  grid-template-columns: 1fr 1fr;   /* left & right */
+  gap:80px;
+  justify-items:center;
+  align-items:start;
+  max-width:760px;
+  margin:0 auto;
+}
+.col{ text-align:center; }
+.col h3{ margin:0 0 8px; }
+.col p{ margin:6px 0; }
+
+/* bottom title */
+.projects{ margin-top:10px; }
+
+/* small screens stack nicely */
+@media (max-width:640px){
+  .two-col{ grid-template-columns:1fr; gap:28px; }
+}
